@@ -18,6 +18,7 @@
     <path d="m75 261 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z"/>
     <path d="m437 261 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z"/>
   </g>
+  <text x="275" y="367" fill="#102b46" stroke="#b79a55" stroke-width="3" font-family="Georgia,serif" font-size="170" font-weight="700" text-anchor="middle">M</text>
   <g fill="none" stroke="#b79a55" stroke-width="5" stroke-linecap="round">
     <path d="M101 220v49M116 205v66M131 197v70"/>
     <path d="M411 220v49M396 205v66M381 197v70"/>
