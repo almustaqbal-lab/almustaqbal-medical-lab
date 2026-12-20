@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23102b46'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <title>معمل المستقبل للتحاليل الطبية</title>
+  <style>
+    :root {
+      --navy: #102b46;
+      --gold: #b79a55;
+      --ink: #17212b;
+      --muted: #687786;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 15% 10%, #b79a5512, transparent 24rem),
+        #f5f7fa;
+      color: var(--ink);
+      font-family: Tahoma, Arial, sans-serif;
+    }
+
+    main {
+      width: min(560px, calc(100% - 24px));
+      margin: 24px auto;
+      padding: 26px 20px 32px;
+      background: #fff;
+      min-height: calc(100vh - 48px);
+      border-radius: 28px;
+      box-shadow: 0 12px 40px #102b4612;
+    }
+
+    header {
+      text-align: center;
+      padding: 18px 8px 28px;
+    }
+
+    .logo {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 15px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--navy);
+      color: #fff;
+      border: 3px solid var(--gold);
+      box-shadow: 0 8px 24px #102b4620;
+    }
+
+    .logo svg {
+      width: 52px;
+      height: 52px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    h1 {
+      font-size: 27px;
+      color: var(--navy);
+      margin: 8px 0;
+    }
+
+    .en {
+      direction: ltr;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .tag {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .links {
+      display: grid;
+      gap: 15px;
+    }
+
+    a.link,
+    button.link {
+      width: 100%;
+      min-height: 76px;
+      border: 1.5px solid var(--gold);
+      border-radius: 50px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 18px;
+      text-decoration: none;
+      color: var(--ink);
+      font: 700 18px Tahoma, Arial, sans-serif;
+      cursor: pointer;
+      transition: transform .16s ease, background .16s ease, box-shadow .16s ease;
+    }
+
+    a.link:hover,
+    button.link:not(:disabled):hover {
+      transform: translateY(-2px);
+      background: #fbf8f0;
+      box-shadow: 0 8px 18px #102b4612;
+    }
+
+    a.link:active,
+    button.link:not(:disabled):active {
+      transform: translateY(0);
+    }
+
+    a.link:focus-visible,
+    button.link:focus-visible {
+      outline: 3px solid #b79a5580;
+      outline-offset: 3px;
+    }
+
+    .ico {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: 700;
+      font-size: 22px;
+      flex: 0 0 48px;
+    }
+
+    .label {
+      flex: 1;
+      text-align: center;
+    }
+
+    .facebook { background: #1877f2; }
+    .tiktok { background: #111; }
+    .whatsapp { background: #25d366; }
+    .insta { background: linear-gradient(35deg, #ffb000, #ed287d, #7138c9); }
+    .cash { background: #e60000; }
+    .pay { background: #1685d5; }
+
+    .disabled {
+      opacity: .52;
+      cursor: not-allowed !important;
+    }
+
+    .small {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--muted);
+      display: block;
+      margin-top: 4px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 25px;
+      line-height: 1.8;
+    }
+
+    #toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translate(-50%, 20px);
+      background: var(--navy);
+      color: white;
+      padding: 12px 18px;
+      border-radius: 30px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s, transform .2s;
+      white-space: nowrap;
+      max-width: calc(100% - 32px);
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    @media (max-width: 480px) {
+      main {
+        width: 100%;
+        min-height: 100vh;
+        margin: 0;
+        border-radius: 0;
+        padding-inline: 14px;
+      }
+
+      h1 { font-size: 23px; }
+      a.link, button.link { font-size: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <path d="M32 10v44M10 32h44"></path>
+          <circle cx="32" cy="32" r="22"></circle>
+          <path d="M25 24h14M25 40h14"></path>
+        </svg>
+      </div>
+      <h1>معمل المستقبل للتحاليل الطبية</h1>
+      <div class="en">AL-MOUSTAQBAL MEDICAL LAB</div>
+      <p class="tag">دقة في النتائج.. ثقة في الخدمة</p>
+    </header>
+
+    <section class="links" aria-label="روابط التواصل والدفع">
+      <a class="link" href="https://www.facebook.com/share/19s8ReUGS6/" target="_blank" rel="noopener">
+        <span class="ico facebook">f</span>
+        <span class="label">Facebook</span>
+      </a>
+
+      <button class="link disabled" type="button" disabled>
+        <span class="ico insta">◎</span>
+        <span class="label">Instagram <span class="small">قريباً</span></span>
+      </button>
+
+      <a class="link" href="https://www.tiktok.com/@user3030872361737?_r=1&amp;_t=ZS-9CNEqm0XXmO" target="_blank" rel="noopener">
+        <span class="ico tiktok">♪</span>
+        <span class="label">TikTok</span>
+      </a>
+
+      <a class="link" href="https://wa.me/201096402612" target="_blank" rel="noopener">
+        <span class="ico whatsapp">☎</span>
+        <span class="label">WhatsApp</span>
+      </a>
+
+      <button class="link" type="button" onclick="copyNumber('InstaPay')">
+        <span class="ico pay">IP</span>
+        <span class="label">InstaPay <span class="small">01096402612 — اضغط لنسخ الرقم</span></span>
+      </button>
+
+      <button class="link" type="button" onclick="copyNumber('Vodafone Cash')">
+        <span class="ico cash">V</span>
+        <span class="label">Vodafone Cash <span class="small">01096402612 — اضغط لنسخ الرقم</span></span>
+      </button>
+    </section>
+
+    <footer>
+      معمل المستقبل للتحاليل الطبية<br>
+      يرجى مراجعة اسم المستفيد والبيانات قبل تحويل أي مبلغ.
+    </footer>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite">تم نسخ الرقم</div>
+
+  <script>
+    function copyNumber(service) {
+      const number = '01096402612';
+
+      function showToast() {
+        const toast = document.getElementById('toast');
+        toast.textContent = 'تم نسخ رقم ' + service + ': ' + number;
+        toast.classList.add('show');
+        clearTimeout(window.toastTimer);
+        window.toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+      }
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(number).then(showToast).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+
+      function fallbackCopy() {
+        const field = document.createElement('textarea');
+        field.value = number;
+        field.setAttribute('readonly', '');
+        field.style.position = 'fixed';
+        field.style.opacity = '0';
+        document.body.appendChild(field);
+        field.select();
+        try { document.execCommand('copy'); } catch (error) {}
+        field.remove();
+        showToast();
+      }
+    }
+  </script>
+</body>
+</html>
