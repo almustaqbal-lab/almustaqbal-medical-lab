@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">شعار معمل المستقبل للتحاليل الطبية</title>
+  <defs>
+    <path id="top-arc" d="M 75 250 A 181 181 0 0 1 437 250"/>
+    <path id="bottom-arc" d="M 95 324 A 170 170 0 0 0 417 324"/>
+  </defs>
+  <circle cx="256" cy="256" r="247" fill="#102b46"/>
+  <circle cx="256" cy="256" r="234" fill="#fff" stroke="#b79a55" stroke-width="7"/>
+  <circle cx="256" cy="256" r="207" fill="#fff" stroke="#102b46" stroke-width="5"/>
+  <circle cx="256" cy="256" r="174" fill="#fff" stroke="#b79a55" stroke-width="3"/>
+  <text fill="#102b46" font-family="Tahoma,Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="1">
+    <textPath href="#top-arc" startOffset="50%" text-anchor="middle">معمل المستقبل</textPath>
+  </text>
+  <text fill="#102b46" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="2">
+    <textPath href="#bottom-arc" startOffset="50%" text-anchor="middle">AL-MUSTAQBAL LAB</textPath>
+  </text>
+  <g fill="#102b46">
+    <path d="m75 261 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z"/>
+    <path d="m437 261 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z"/>
+  </g>
+  <g fill="none" stroke="#b79a55" stroke-width="5" stroke-linecap="round">
+    <path d="M101 220v49M116 205v66M131 197v70"/>
+    <path d="M411 220v49M396 205v66M381 197v70"/>
+  </g>
+  <path d="M192 369h128l-12 15H204z" fill="#102b46"/>
+  <path d="m206 356 20-8 66 8 15 12H205z" fill="#102b46"/>
+  <path d="m216 328 13-27 21 11-11 27z" fill="#102b46"/>
+  <path d="m231 296 54-91 22 13-54 91z" fill="#145588" stroke="#102b46" stroke-width="6"/>
+  <path d="m276 194 17-28 33 19-17 28z" fill="#102b46" stroke="#b79a55" stroke-width="5"/>
+  <path d="m315 177 23 14-17 29-23-14z" fill="#145588" stroke="#102b46" stroke-width="5"/>
+  <path d="m289 234 43 25-12 20-43-25z" fill="#b79a55"/>
+  <path d="M272 267c-41-34-91-28-102 5-12 34 19 63 58 51 24-7 40-30 57-46 18-17 37-30 58-26 24 4 35 28 26 48-10 21-40 29-66 16" fill="none" stroke="#145588" stroke-width="9" stroke-linecap="round"/>
+  <path d="M292 263c-18 17-35 42-46 65-10 20-18 31-36 37m93-93c20-17 36-36 45-59" fill="none" stroke="#b79a55" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#102b46" stroke-width="4">
+    <path d="m259 283 35 11M248 300l33 12M239 317l29 12M324 246l33 12M311 258l34 13"/>
+  </g>
+  <path d="M235 385h42l-7 13h-28z" fill="#b79a55"/>
+  <path d="M243 399h26l-5 10h-16z" fill="#102b46"/>
+  <circle cx="198" cy="218" r="11" fill="#e5aa35"/>
+  <circle cx="321" cy="324" r="9" fill="#e5aa35"/>
+  <circle cx="183" cy="326" r="8" fill="#e5aa35"/>
+</svg>

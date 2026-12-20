@@ -41,26 +41,11 @@
     }
 
     .logo {
-      width: 92px;
-      height: 92px;
+      width: 138px;
+      height: 138px;
       margin: 0 auto 15px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: var(--navy);
-      color: #fff;
-      border: 3px solid var(--gold);
-      box-shadow: 0 8px 24px #102b4620;
-    }
-
-    .logo svg {
-      width: 52px;
-      height: 52px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 2.2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
+      display: block;
+      object-fit: contain;
     }
 
     h1 {
@@ -211,13 +196,7 @@
 <body>
   <main>
     <header>
-      <div class="logo" aria-hidden="true">
-        <svg viewBox="0 0 64 64">
-          <path d="M32 10v44M10 32h44"></path>
-          <circle cx="32" cy="32" r="22"></circle>
-          <path d="M25 24h14M25 40h14"></path>
-        </svg>
-      </div>
+      <img class="logo" src="./assets/lab-logo.svg" alt="شعار معمل المستقبل للتحاليل الطبية" width="138" height="138">
       <h1>معمل المستقبل للتحاليل الطبية</h1>
       <div class="en">AL-MOUSTAQBAL MEDICAL LAB</div>
       <p class="tag">دقة في النتائج.. ثقة في الخدمة</p>
